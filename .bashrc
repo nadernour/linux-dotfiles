@@ -100,13 +100,6 @@ alias untar='tar -xvf'
 alias unbz2='tar -xvjf'
 alias ungz='tar -xvzf'
 
-# Search command line history
-alias h='history | grep '
-
-# Search running processes
-alias p='ps aux | grep '
-alias topcpu='/bin/ps -eo pcpu,pid,user,args | sort -k 1 -r | head -10'
-
 # Shutdown/Restart
 alias poweroff='systemctl poweroff'
 alias reboot='systemctl reboot'
